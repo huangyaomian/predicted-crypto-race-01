@@ -1,0 +1,10 @@
+{
+  "name": "predicted-crypto-race-01-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs"
+  }
+}
